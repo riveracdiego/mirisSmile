@@ -1,0 +1,192 @@
+/* ============================
+      VARIABLES DE COLOR  
+============================ */
+:root {
+    --rosa-mx: #E4007C;
+    --gris-claro: #F2F2F2;
+    --negro: #000;
+    --blanco: #fff;
+  
+    --container: 1200px;
+    --radius: 14px;
+  }
+  
+  /* ============================
+          BASE GENERAL  
+  ============================ */
+  body {
+    font-family: "Montserrat", sans-serif;
+    background: var(--blanco);
+    color: var(--negro);
+    line-height: 1.6;
+  }
+  
+  .container {
+    max-width: var(--container);
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+  
+  h1, h2, h3 {
+    font-weight: 700;
+    margin: 1rem;
+  }
+  
+  .section {
+    padding: 4rem 0;
+  }
+  
+  .btn-primary {
+    background: var(--rosa-mx);
+    color: var(--blanco);
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: var(--radius);
+    cursor: pointer;
+    transition: 0.3s ease;
+  }
+  
+  .btn-primary:hover {
+    background: #c7006b;
+  }
+  
+  /* ============================
+             NAVBAR  
+  ============================ */
+  
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 0;
+  }
+  
+  .logo {
+    font-size: 1.7rem;
+    font-weight: 700;
+  }
+  
+  .nav-links {
+    display: flex;
+    gap: 2rem;
+  }
+  
+  .nav-links a {
+    color: var(--negro);
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s ease;
+  }
+  
+  .nav-links a:hover {
+    color: var(--rosa-mx);
+  }
+  
+  .mobile-toggle {
+    display: none;
+  }
+  
+  /* ============================
+               HERO  
+  ============================ */
+  
+  .hero {
+    text-align: center;
+    padding: 6rem 2rem;
+    background: var(--gris-claro);
+    border-radius: 20px;
+    margin-top: 2rem;
+  }
+  
+  .hero h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+  }
+  
+  /* ============================
+             SLIDER  
+  ============================ */
+  
+  .slider img {
+    width: 100%;
+    border-radius: var(--radius);
+  }
+  
+  .slider-controls button {
+    background: var(--rosa-mx);
+    color: var(--blanco);
+    border: none;
+    padding: .7rem 1.4rem;
+    border-radius: var(--radius);
+    cursor: pointer;
+  }
+  
+  /* ============================
+           SERVICIOS  
+  ============================ */
+  
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+  }
+  
+  .card {
+    padding: 2rem;
+    background: var(--gris-claro);
+    border-radius: var(--radius);
+    transition: 0.3s ease;
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+  }
+  
+  /* ============================
+            CONTACTO  
+  ============================ */
+  
+  .contact-form input,
+  .contact-form textarea {
+    width: 100%;
+    padding: 1rem;
+    border: 1px solid #ddd;
+    border-radius: var(--radius);
+    font-size: 1rem;
+  }
+  
+  .contact-form button {
+    width: 100%;
+    margin-top: 1rem;
+  }
+  
+  /* ============================
+             WHATSAPP  
+  ============================ */
+  
+  .whatsapp-btn {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #25D366;
+    color: white;
+    padding: 1rem;
+    border-radius: 50%;
+    font-size: 1.7rem;
+    text-decoration: none;
+    box-shadow: 0 4px 14px rgba(0,0,0,.2);
+    z-index: 999;
+  }
+  
+  /* ============================
+               FOOTER  
+  ============================ */
+  
+  footer {
+    text-align: center;
+    padding: 2rem 0;
+    margin-top: 2rem;
+    background: var(--gris-claro);
+    border-radius: 20px 20px 0 0;
+  }
+  
